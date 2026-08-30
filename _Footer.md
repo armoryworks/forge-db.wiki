@@ -1,0 +1,1 @@
+[forge-db](https://github.com/armoryworks/forge-db) · Apache 2.0 · built by [Armory Works](https://armoryworks.com) — a spoke of the [Forge wiki](https://github.com/armoryworks/forge/wiki); the authoritative detail lives in [`docs/DESIGN.md`](https://github.com/armoryworks/forge-db/blob/main/docs/DESIGN.md).
